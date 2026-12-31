@@ -31,10 +31,10 @@ data/*
 *.log
 logs/
 
-# AI models and large artifacts
+# AI model weights and large artifacts
 *.gguf
 *.safetensors
-models/
+/models/
 
 # IDE and OS
 .vscode/
