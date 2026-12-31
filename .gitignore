@@ -1,0 +1,54 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated reports and runtime data
+reports/*
+!reports/.gitkeep
+data/*
+!data/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# AI models and large artifacts
+*.gguf
+*.safetensors
+models/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Coverage and build
+.coverage
+htmlcov/
+dist/
+build/
